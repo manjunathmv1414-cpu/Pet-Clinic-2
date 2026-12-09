@@ -1,0 +1,6 @@
+{
+  "name": "Vespera Veterinary Clinic",
+  "description": "A modern editorial veterinary clinic website offering comprehensive pet healthcare services, clinical team profiles, pet health resources, and online appointment enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight-indigo: #141B3A;
+  --color-royal-violet: #5B3A8C;
+  --color-warm-amber: #F2A541;
+  --color-deep-burgundy: #4A0E0E;
+  --color-soft-ivory: #F5F1E8;
+  --color-muted-cocoa: #5F464B;
+
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F5F1E8;
+    color: #141B3A;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  /* Accessible focus indicators */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #F2A541;
+    outline-offset: 2px;
+  }
+}
+
+/* Custom organic asymmetric masks for editorial photography */
+.organic-hero-mask {
+  border-radius: 42% 58% 48% 52% / 36% 42% 58% 64%;
+}
+
+.organic-arch-mask {
+  border-radius: 160px 160px 28px 28px;
+}
+
+.organic-editorial-mask {
+  border-radius: 24px 110px 24px 72px;
+}
+
+.organic-soft-pebble {
+  border-radius: 64px 28px 80px 32px;
+}
+
+/* Subtle paw print float animation with reduced-motion safeguard */
+@keyframes gentlePawStep {
+  0%, 100% {
+    opacity: 0.14;
+    transform: translateY(0px);
+  }
+  50% {
+    opacity: 0.34;
+    transform: translateY(-4px);
+  }
+}
+
+.animate-paw-step {
+  animation: gentlePawStep 4.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-paw-step {
+    animation: none;
+    opacity: 0.22;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
