@@ -1,9 +1,15 @@
+import vetAndDogImg from '../assets/images/philosophy_bond_1795261908384.jpg';
+import catPortraitImg from '../assets/images/hero_cat_portrait_1795261915206.jpg';
+import consultationSuiteImg from '../assets/images/clinic_consultation_suite_1795261911471.jpg';
+import diagnosticsLabImg from '../assets/images/clinic_diagnostics_lab_1795261911456.jpg';
+import vetPortraitImg from '../assets/images/vet_portrait_lead_1795261919778.jpg';
+
 export const CLINIC_IMAGES = {
-  vetAndDog: '/src/assets/images/philosophy_bond_1795261908384.jpg',
-  catPortrait: '/src/assets/images/hero_cat_portrait_1795261915206.jpg',
-  consultationSuite: '/src/assets/images/clinic_consultation_suite_1795261911471.jpg',
-  diagnosticsLab: '/src/assets/images/clinic_diagnostics_lab_1795261911456.jpg',
-  vetPortrait: '/src/assets/images/vet_portrait_lead_1795261919778.jpg',
+  vetAndDog: vetAndDogImg,
+  catPortrait: catPortraitImg,
+  consultationSuite: consultationSuiteImg,
+  diagnosticsLab: diagnosticsLabImg,
+  vetPortrait: vetPortraitImg,
 } as const;
 
 export const CLINIC_INFO = {
